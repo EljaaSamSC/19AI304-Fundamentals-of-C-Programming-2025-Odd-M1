@@ -282,7 +282,7 @@ int main() {
 }
 ~~~
 # Output:
-![Uploading image.png…]()
+<img width="181" height="50" alt="image" src="https://github.com/user-attachments/assets/bcb7c176-fd9a-4a67-b146-dd9a00a47168" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
